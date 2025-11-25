@@ -1,0 +1,7 @@
+{
+  "name": "Copy of ParaTrace: UAP & Paranormal Tracker",
+  "description": "A real-time dashboard for tracking and analyzing UAP, USO, and paranormal activity reports using Gemini AI for aggregation and credibility scoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
